@@ -30,7 +30,7 @@ Real-world implementations and production guidance:
 
 Resources for developers and troubleshooting:
 
-- **[API Reference](https://pkg.go.dev/github.com/RumenDamyanov/go-chatbot)** - Complete API documentation
+- **[API Reference](API-Reference)** - Complete API documentation
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 - **[Contributing](Contributing)** - How to contribute to the project
 - **[FAQ](FAQ)** - Frequently asked questions
